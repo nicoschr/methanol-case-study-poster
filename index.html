@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Methanol Case Study Links</title>
+  <meta name="description" content="Scientific poster links for the methanol case study: SENSE code, author profile, and SUPERLab.">
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #111111;
+      --muted: #5f6368;
+      --line: #d8dde3;
+      --blue: #1eaacd;
+      --green: #228833;
+      --purple: #6e41be;
+      --paper: #ffffff;
+      --soft: #f6f8fa;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Fira Sans", Arial, Helvetica, sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+    }
+
+    main {
+      width: min(760px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 56px 0 48px;
+    }
+
+    header {
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 24px;
+      margin-bottom: 28px;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(2rem, 5vw, 3.25rem);
+      line-height: 1.05;
+      letter-spacing: 0;
+    }
+
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1.08rem;
+      line-height: 1.5;
+      max-width: 62ch;
+    }
+
+    .links {
+      display: grid;
+      gap: 14px;
+    }
+
+    a.card {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      border: 1px solid var(--line);
+      border-left: 8px solid var(--blue);
+      border-radius: 8px;
+      padding: 18px 20px;
+      background: var(--paper);
+    }
+
+    a.card:nth-child(2) {
+      border-left-color: var(--green);
+    }
+
+    a.card:nth-child(3) {
+      border-left-color: var(--purple);
+    }
+
+    a.card:hover,
+    a.card:focus-visible {
+      outline: none;
+      background: var(--soft);
+      border-color: #aeb7c2;
+    }
+
+    .label {
+      display: block;
+      font-weight: 700;
+      font-size: 1.18rem;
+      margin-bottom: 4px;
+    }
+
+    .url {
+      display: block;
+      color: var(--muted);
+      overflow-wrap: anywhere;
+      line-height: 1.35;
+    }
+
+    footer {
+      margin-top: 30px;
+      color: var(--muted);
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Methanol Case Study</h1>
+      <p class="subtitle">
+        Links for the scientific poster on environmental and social ranking of methanol production routes.
+      </p>
+    </header>
+
+    <section class="links" aria-label="Poster links">
+      <a class="card" href="https://github.com/nicoschr/SENSE.git">
+        <span class="label">SENSE repository</span>
+        <span class="url">github.com/nicoschr/SENSE</span>
+      </a>
+
+      <a class="card" href="https://www.linkedin.com/in/nicolas-schr%C3%B6der-729692207">
+        <span class="label">Nicolas Schröder</span>
+        <span class="url">linkedin.com/in/nicolas-schröder-729692207</span>
+      </a>
+
+      <a class="card" href="https://www.linkedin.com/company/superlab-icb-eth/">
+        <span class="label">SUPERLab, ETH Zurich</span>
+        <span class="url">linkedin.com/company/superlab-icb-eth</span>
+      </a>
+    </section>
+
+    <footer>
+      Environmental and social ranking of methanol production routes.
+    </footer>
+  </main>
+</body>
+</html>
